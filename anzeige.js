@@ -1,4 +1,4 @@
-/* Zapffass · Vorführung der Siebensegment-Anzeige.
+/* Zapf! · Vorführung der Siebensegment-Anzeige.
    Zeigt den Ablauf wie am echten Fass: PUSH, PAY, ZAPF, die Milliliter, SAUF. */
 (function () {
   'use strict';
@@ -62,7 +62,7 @@
   var ablauf = [
     function (w) { zeige('PUSH'); schritt(1, 'Bereit: Der Gast drückt die Taste für 0,5 Liter.'); w(2400); },
     function (w) { zeige('PAY '); schritt(2, 'PAY: bezahlen mit Karte oder Handy.'); w(2200); },
-    function (w) { zeige('ZAPF'); schritt(3, 'ZAPF: Das Team hat an der Bar freigegeben.'); w(1800); },
+    function (w) { zeige('ZAPF'); schritt(3, 'ZAPF: Das Personal hat freigegeben.'); w(1800); },
     function (w) {
       schritt(4, 'Der Gast zapft selbst, die Anzeige zählt mit.');
       var t0 = performance.now(), dauer = 3200;

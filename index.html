@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zapffass · Selbstzapfen mit Stil</title>
-<meta name="description" content="Das elektronische Zapffass für Feste, Biergärten und Gastronomie: Gast wählt 0,3 oder 0,5 Liter, zahlt bargeldlos und zapft nach Freigabe durch das Personal selbst. Gebaut von drei Studierenden der TU München. Pilotpartner gesucht.">
-<meta property="og:title" content="Zapffass · Selbstzapfen mit Stil">
-<meta property="og:description" content="Ein echtes Holzfass mit Steuerung: Menge wählen, bargeldlos zahlen, selbst zapfen. Pilotpartner in München gesucht.">
+<title>Zapf! · Selbstzapfen mit Stil</title>
+<meta name="description" content="Zapf! ist ein Holzfass mit Zapfhahn und Steuerung: Der Gast wählt 0,3 oder 0,5 Liter, zahlt bargeldlos und zapft nach Freigabe durch das Personal selbst. An der Schänke im Biergarten oder am Tisch in der Gaststätte. Gebaut von drei Studierenden der TU München.">
+<meta property="og:title" content="Zapf! · Selbstzapfen mit Stil">
+<meta property="og:description" content="Ein echtes Holzfass mit Steuerung: Menge wählen, bargeldlos zahlen, selbst zapfen. Für Biergärten, Feste, Bars und Gaststätten. Pilotbetriebe für 2027 gesucht.">
 <meta property="og:image" content="bilder/zapffass-front.jpg">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#24160e">
@@ -17,13 +17,13 @@
 
 <header class="kopf">
   <div class="kopf-innen">
-    <a class="marke" href="#start" aria-label="Zapffass, zum Anfang">
-      <svg class="marke-zeichen" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#e8a33d"/><text x="20" y="27" text-anchor="middle" font-family="Georgia,serif" font-size="20" font-weight="700" fill="#24160e">Z</text></svg>
-      <span>Zapffass</span>
+    <a class="marke" href="#start" aria-label="Zapf!, zum Anfang">
+      <img class="marke-wort" src="bilder/zapf-wortmarke-hell.svg" width="843" height="411" alt="Zapf!">
     </a>
     <nav class="navi" aria-label="Seitenbereiche">
       <a href="#so-gehts">So geht's</a>
-      <a href="#brauereien">Für Brauereien</a>
+      <a href="#modelle">Zwei Modelle</a>
+      <a href="#wirte">Für Wirte</a>
       <a href="#stand">Stand</a>
       <a href="#team">Team</a>
     </nav>
@@ -36,18 +36,18 @@
   <section class="held">
     <div class="held-innen">
       <div class="held-text">
-        <p class="vorzeile">Pilotpartner gesucht · München</p>
-        <h1>Zapffass</h1>
+        <p class="vorzeile">Pilotbetriebe für 2027 gesucht · München</p>
+        <h1><img class="held-wort" src="bilder/zapf-wortmarke-hell.svg" width="843" height="411" alt="Zapf!"></h1>
         <p class="claim">Selbstzapfen mit Stil</p>
-        <p class="einleitung">Das elektronische Zapffass für Feste, Biergärten und Gastronomie. Außen ein echtes Holzfass, innen die Steuerung: Der Gast wählt die Menge, zahlt bargeldlos und zapft selbst.</p>
+        <p class="einleitung">Außen ein echtes Holzfass, innen die Steuerung. Der Gast wählt die Menge, zahlt bargeldlos und zapft selbst. An der Schänke im Biergarten, am Fest und an der Bar, oder direkt am Tisch in der Gaststätte.</p>
         <div class="knoepfe">
           <a class="knopf" href="#kontakt">Pilot anfragen</a>
-          <a class="knopf knopf-hell" href="zapffass-kurzvorstellung.pdf">Kurzvorstellung (PDF)</a>
+          <a class="knopf knopf-hell" href="#modelle">Die zwei Modelle</a>
         </div>
         <p class="herkunft"><span class="mini-segment" aria-hidden="true">0,5</span> Entwickelt und gebaut von drei Studierenden der Technischen Universität München</p>
       </div>
       <figure class="held-bild">
-        <img src="bilder/zapffass-front.jpg" width="900" height="900" alt="Das Zapffass von vorn: Holzfass mit Zapfhahn, roter Ziffernanzeige und Tasten für 0,3 und 0,5 Liter">
+        <img src="bilder/zapffass-front.jpg" width="900" height="900" alt="Zapf! von vorn: Holzfass mit Zapfhahn, roter Ziffernanzeige und Tasten für 0,3 und 0,5 Liter">
       </figure>
     </div>
   </section>
@@ -58,60 +58,70 @@
       <h2 id="so-gehts-titel">Vier Schritte, ein volles Glas</h2>
       <div class="vorfuehrung">
         <div class="anzeige-rahmen">
-          <svg class="anzeige" id="anzeige" viewBox="0 0 280 120" role="img" aria-label="Ziffernanzeige des Zapffass"></svg>
+          <svg class="anzeige" id="anzeige" viewBox="0 0 280 120" role="img" aria-label="Ziffernanzeige von Zapf!"></svg>
           <p class="anzeige-text" id="anzeigeText" aria-live="polite">Bereit: Der Gast drückt eine Taste.</p>
         </div>
         <ol class="schritte" id="schritte">
           <li data-schritt="1"><span class="schritt-nr">1</span><div><h3>Menge wählen</h3><p>Taste für 0,3 oder 0,5 Liter drücken.</p></div></li>
           <li data-schritt="2"><span class="schritt-nr">2</span><div><h3>Bezahlen</h3><p>Mit Karte oder Handy, ohne Wechselgeld.</p></div></li>
-          <li data-schritt="3"><span class="schritt-nr">3</span><div><h3>Freigabe</h3><p>Das Team gibt per Knopf an der Bar frei.</p></div></li>
-          <li data-schritt="4"><span class="schritt-nr">4</span><div><h3>Selbst zapfen</h3><p>Hebel ziehen, das Ventil schließt von selbst.</p></div></li>
+          <li data-schritt="3"><span class="schritt-nr">3</span><div><h3>Freigabe</h3><p>Das Personal gibt per Knopf frei.</p></div></li>
+          <li data-schritt="4"><span class="schritt-nr">4</span><div><h3>Selbst zapfen</h3><p>Hebel ziehen, das Ventil schließt bei der gewählten Menge von selbst.</p></div></li>
         </ol>
       </div>
     </div>
   </section>
 
-  <section class="abschnitt abschnitt-hell" id="brauereien" aria-labelledby="brauereien-titel">
+  <section class="abschnitt abschnitt-hell" id="modelle" aria-labelledby="modelle-titel">
     <div class="innen">
-      <p class="vorzeile">Für Brauereien und Wirte</p>
-      <h2 id="brauereien-titel">Mehr Ausschank, weniger Engpass</h2>
-      <div class="vorteile">
-        <article><h3>Entlastet den Ausschank</h3><p>Zapfen und Kassieren übernimmt der Gast, Ihr Personal gibt nur noch per Knopf frei.</p></article>
-        <article><h3>Genaue Mengen</h3><p>Jede Zapfung endet bei 0,3 oder 0,5 Litern. Weniger Über- und Unterausschank.</p></article>
-        <article><h3>Mehr Ausschank</h3><p>Ohne Schlange am Hahn bestellen Gäste öfter nach. Jede Zapfung ist bezahlt.</p></article>
-        <article><h3>Ihre Marke in jeder Story</h3><p>Gäste filmen das Selbstzapfen und posten es, mit Ihrem Logo auf der Fassfront.</p></article>
-      </div>
-
-      <div class="rechnung">
-        <div class="rechnung-kasten">
-          <p>Vorteil je Fest, rund</p>
-          <p class="rechnung-zahl">220 €</p>
-          <p>nach Kartengebühren, aus weniger Schankverlust und weniger Personal am Ausschank</p>
-        </div>
-        <div class="rechnung-tabelle">
-          <h3>Rechenbeispiel: ein Fest mit vier Fässern</h3>
-          <table>
-            <thead><tr><th scope="col"></th><th scope="col">Von Hand</th><th scope="col">Zapffass</th></tr></thead>
-            <tbody>
-              <tr><th scope="row">Schankverlust je Fass</th><td>8 %</td><td>3 %</td></tr>
-              <tr><th scope="row">Verkaufte Halbe (0,5 l)</th><td>220</td><td>232</td></tr>
-              <tr><th scope="row">Personal an Hahn und Kasse</th><td>3 Kräfte</td><td>1 Aufsicht</td></tr>
-              <tr><th scope="row">Personalkosten (15 € je Stunde)</th><td>270 €</td><td>90 €</td></tr>
-            </tbody>
-          </table>
-          <p class="klein">Annahmen: 4 Fässer à 30 Liter, 6 Stunden, 0,5 Liter zu 5,50 €, Kartengebühr 1,39 %. Beispielrechnung, keine Zusage. Gern rechnen wir mit Ihren Zahlen.</p>
-        </div>
-      </div>
-
-      <div class="hinweise">
-        <p><b>Technik:</b> Das Zapffass arbeitet mit dem üblichen 30-Liter-Fass, CO2 und einem Durchlaufkühler; es sitzt vor Ihrer Schanktechnik, nicht an ihrer Stelle.</p>
-        <p><b>Jugendschutz:</b> Jede Zapfung gibt das Personal per Knopf frei, der nur hinter der Bar erreichbar ist.</p>
-        <p><b>Für Schanktechnik-Anbieter:</b> Das Holzfass ist unser Design. Steuerung, Mengenstopp, Bezahlung und Freigabe an der Bar bieten wir auch als Modul für bestehende Anlagen an.</p>
+      <p class="vorzeile">Zwei Modelle</p>
+      <h2 id="modelle-titel">An der Schänke oder am Tisch</h2>
+      <div class="modelle">
+        <article class="modell">
+          <p class="modell-wo">Biergarten · Fest · Bar</p>
+          <h3>Zapf! an der Schänke</h3>
+          <p>Einige Geräte stehen neben der Schänke. In der Stoßzeit holen sich die Gäste ihr Bier selbst, statt anzustehen; die Schlange am Hahn wird kürzer, das Personal hat die Hände frei.</p>
+          <p class="modell-zahl"><b>bis 3 von 4</b> Halben zapft der Gast selbst</p>
+        </article>
+        <article class="modell">
+          <p class="modell-wo">Gaststätte · Wirtshaus</p>
+          <h3>Zapf! am Tisch</h3>
+          <p>Ein Gerät am Gruppentisch, etwa an jedem achten Tisch, wie man es vom Bierkarussell kennt. Die Runde zapft nach, ohne zu warten; Bestellen, Bringen und Kassieren am Tisch fallen weg.</p>
+          <p class="modell-zahl"><b>rund 8 von 10</b> Halben am Tisch zapft der Gast selbst</p>
+        </article>
       </div>
     </div>
   </section>
 
-  <section class="abschnitt" id="stand" aria-labelledby="stand-titel">
+  <section class="abschnitt" id="wirte" aria-labelledby="wirte-titel">
+    <div class="innen">
+      <p class="vorzeile">Für Brauereien und Wirte</p>
+      <h2 id="wirte-titel">Mehr Ausschank, weniger Engpass</h2>
+      <div class="vorteile">
+        <article><h3>Weniger Schwund</h3><p>Jede Zapfung endet genau bei 0,3 oder 0,5 Litern. Wir rechnen mit 3 statt 5 Prozent Schankverlust.</p></article>
+        <article><h3>Weniger Arbeit</h3><p>Die Freigabe dauert 2 Sekunden statt rund 28 Sekunden Zapfen und Kassieren je Halbe.</p></article>
+        <article><h3>Mehr Bier</h3><p>Ohne Schlange und ohne Warten am Tisch bestellen Gäste öfter nach. Jede Zapfung ist bezahlt.</p></article>
+        <article><h3>Ein Erlebnis</h3><p>Gäste filmen das Selbstzapfen und posten es, mit Ihrem Logo auf der Fassfront.</p></article>
+      </div>
+
+      <h3 class="zahlen-titel">Mehr Gewinn je Fass, nach Art des Betriebs</h3>
+      <div class="zahlen">
+        <div class="zahl-karte"><p class="zahl">+ 10 %</p><h4>Biergarten</h4><p>an der Schänke; im großen Biergarten rund <b>308.000 €</b> mehr je Saison</p></div>
+        <div class="zahl-karte"><p class="zahl">+ 11 %</p><h4>Fest und Kirta</h4><p>an der Schänke, mehrere Geräte im Zelt</p></div>
+        <div class="zahl-karte"><p class="zahl">+ 6 %</p><h4>Gaststätte</h4><p>am Tisch, Zapf! an 5 von 40 Tischen</p></div>
+        <div class="zahl-karte"><p class="zahl">+ 5 %</p><h4>Bar</h4><p>ein Gerät am Tresen</p></div>
+      </div>
+      <p class="klein">Realistische Annahmen je Art des Betriebs, nach Kosten für Gerät und Kartenzahlung. Beispielrechnung, keine Zusage. Gern rechnen wir mit Ihren Zahlen; beim ersten Einsatz messen wir Schwund, Zapfzeiten und Nachbestellungen.</p>
+
+      <div class="hinweise">
+        <p><b>Kaufen oder mieten:</b> Zapf! gibt es zum Kauf mit Software-Abo, zur Saison- oder Festmiete, mit oder ohne Betreuung, oder ohne Anschaffung mit einem kleinen Betrag je gezapftem Bier.</p>
+        <p><b>Technik:</b> Zapf! hängt wie jede Schankanlage am KEG mit CO2 und einem Durchlaufkühler; Druck und Durchfluss stellen Sie ein wie gewohnt.</p>
+        <p><b>Jugendschutz:</b> Ohne Freigabe durch das Personal fließt kein Bier. Wer zapfen darf, entscheidet weiter Ihr Team.</p>
+        <p><b>Ausschank:</b> Feste Portionen von 0,3 und 0,5 Litern, gezapft in Gläser mit Füllstrich.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="abschnitt abschnitt-hell" id="stand" aria-labelledby="stand-titel">
     <div class="innen zweispaltig">
       <div>
         <p class="vorzeile">Stand</p>
@@ -120,12 +130,13 @@
           <li class="fertig"><span>Aug 2026</span><h3>Prototyp gebaut</h3><p>Holzfass, Anzeige, Tasten, Zapfhahn.</p></li>
           <li class="fertig"><span>Aug 2026</span><h3>Erster Auftritt</h3><p>Seeheimer Kerb, am Bierstand gezeigt.</p></li>
           <li class="fertig"><span>Nov 2026</span><h3>Ausschanktest bestanden</h3><p>Mit echtem Bier, Kartenzahlung und Mengenstopp.</p></li>
-          <li><span>Winter 2026/27</span><h3>Pilot</h3><p>Bei einem Partner. Vielleicht bei Ihnen?</p></li>
+          <li><span>Dez 2026</span><h3>Erster Einsatz</h3><p>Bei einer Münchner Brauerei.</p></li>
+          <li><span>Saison 2027</span><h3>Pilotbetriebe</h3><p>Im Biergarten, am Fest und in der Gaststätte. Vielleicht bei Ihnen?</p></li>
         </ol>
       </div>
       <figure class="bild-rahmen">
-        <img src="bilder/zapffass-theke.jpg" width="1000" height="904" alt="Das Zapffass auf einer Holztheke">
-        <figcaption>Das Zapffass am Bierstand der Seeheimer Kerb, August 2026</figcaption>
+        <img src="bilder/zapffass-theke.jpg" width="1000" height="904" alt="Zapf! auf einer Holztheke">
+        <figcaption>Zapf! am Bierstand der Seeheimer Kerb, August 2026</figcaption>
       </figure>
     </div>
   </section>
@@ -138,15 +149,15 @@
         <div class="pilot-karte">
           <h3>Was wir mitbringen</h3>
           <ul>
-            <li>Das Zapffass, aufgebaut und angeschlossen</li>
-            <li>Betreuung vor Ort während der Veranstaltung</li>
-            <li>Eine Auswertung danach: Zapfungen, Mengen, Spitzenzeiten</li>
+            <li>Zapf!, aufgebaut und angeschlossen</li>
+            <li>Betreuung vor Ort beim ersten Einsatz</li>
+            <li>Eine Auswertung danach: Zapfungen, Mengen, Spitzenzeiten, Schwund</li>
           </ul>
         </div>
         <div class="pilot-karte pilot-karte-hell">
           <h3>Was wir suchen</h3>
           <ul>
-            <li>Einen Partner für den ersten Einsatz bei einer Veranstaltung</li>
+            <li>Biergärten, Feste und Gaststätten für die Saison 2027</li>
             <li>Ihre Einschätzung zu Kühlung, Reinigung und Fasswechsel</li>
             <li>20 Minuten für ein Gespräch, gern bei Ihnen vor Ort</li>
           </ul>
@@ -172,15 +183,14 @@
       <div>
         <p class="vorzeile">Kontakt</p>
         <h2 id="kontakt-titel">Probieren wir es einen Abend aus?</h2>
-        <p>Wir zeigen Ihnen das Zapffass in 20 Minuten, gern bei Ihnen vor Ort. Schreiben Sie uns einfach.</p>
+        <p>Wir zeigen Ihnen Zapf! in 20 Minuten, gern bei Ihnen vor Ort, und rechnen mit Ihren Zahlen, was es Ihrem Betrieb bringt. Schreiben Sie uns einfach.</p>
         <div class="knoepfe">
-          <a class="knopf" href="mailto:maximilian.mqr@gmail.com?subject=Zapffass%20Pilot">maximilian.mqr@gmail.com</a>
-          <a class="knopf knopf-hell" href="zapffass-kurzvorstellung.pdf">Kurzvorstellung (PDF)</a>
+          <a class="knopf" href="mailto:maximilian.mqr@gmail.com?subject=Zapf!%20Pilot">maximilian.mqr@gmail.com</a>
         </div>
-        <p class="klein">Ansprechpartner: Maximilian Marquart, für das Team Zapffass mit Bennet Marx und Julian Moissl</p>
+        <p class="klein">Ansprechpartner: Maximilian Marquart, für das Team Zapf! mit Bennet Marx und Julian Moissl</p>
       </div>
       <figure class="bild-rahmen">
-        <img src="bilder/zapffass-kerb.jpg" width="1600" height="1066" alt="Das Zapffass im Einsatz am Bierstand">
+        <img src="bilder/zapffass-kerb.jpg" width="1600" height="1066" alt="Zapf! im Einsatz am Bierstand">
       </figure>
     </div>
   </section>
@@ -189,7 +199,7 @@
 
 <footer class="fuss">
   <div class="innen fuss-innen">
-    <p>Zapffass · Selbstzapfen mit Stil · Ein studentisches Projekt in München</p>
+    <p>Zapf! · Selbstzapfen mit Stil · Ein studentisches Projekt in München</p>
     <nav aria-label="Rechtliches"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></nav>
   </div>
 </footer>
